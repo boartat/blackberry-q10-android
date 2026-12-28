@@ -23,15 +23,15 @@ rely on it for emergency calls.
 
 ## 한국어
 
-블랙베리 Q10의 원래 부품 그대로 안드로이드 12L을 켜는 비공식 포팅입니다. BB10은 지워지지 않으며, 다시 시작하면 BB10으로
-돌아갑니다. **이곳은 안내 페이지입니다.** 소스와 설치 파일, 문의는 [boartat/bb2droid](https://github.com/boartat/bb2droid)에
-있습니다.
+블랙베리 Q10을 개조없이 안드로이드 12L을 설치하는 비공식 포팅입니다. BB10은 지워지지않으며, 다시 시작하면 BB10으로
+돌아갑니다. **이곳은 안내 페이지입니다.** 소스와 설치파일, 문의는 [boartat/bb2droid](https://github.com/boartat/bb2droid)에
+있습니다. 감사합니다.
 
 - [내려받기](https://github.com/boartat/bb2droid/releases/tag/v0.2.0-naples)
 - [설치 설명서](https://github.com/boartat/bb2droid/blob/naples-q10/docs/naples-install.ko.md)
 - [루팅 설명서](https://github.com/boartat/bb2droid/blob/naples-q10/docs/naples-root.ko.md) (루팅하면 폰의 내용이 모두 지워집니다)
 
-긴급전화는 시험하지 않았으니 이 폰에 의존하지 않습니다.
+긴급전화가 작동하는지 확인을 못해봤으니 의존하지마세요.
 
 ## Credits
 
