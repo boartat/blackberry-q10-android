@@ -20,7 +20,7 @@ hardware of the Q10** (as of 29 December 2026).
 |---|---|
 | Supported | BlackBerry Q10, model **SQN100-3**, BB10 10.3.3.3216. Tried on one phone |
 | Working | Display, GPU, touch, keyboard, Wi-Fi, Bluetooth, sound, both cameras, NFC (reading a card), headset, internal storage |
-| Partly | GPS: receives satellites, no position seen yet |
+| Works | GPS: the first position took 9 minutes at a window |
 | Not tested | Calls, SMS, mobile data |
 | Missing | VoLTE, deep sleep |
 
