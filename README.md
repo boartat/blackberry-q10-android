@@ -1,5 +1,7 @@
 # Android 12L on the BlackBerry Q10 (Naples)
 
+<p align="center"><img src="docs/images/naples-banner.png" width="720" alt="Naples: a bb2droid fork for BlackBerry Q10"></p>
+
 Naples runs Android 12L (LineageOS 19.1, unofficial) on the original hardware of the BlackBerry Q10. BlackBerry 10 stays
 installed, and a restart brings it back.
 
@@ -20,6 +22,27 @@ installed, and a restart brings it back.
 
 **Before you start:** the phone must be rooted, and rooting erases it. This is experimental and you can lose the phone. Do not
 rely on it for emergency calls.
+
+## Pictures
+
+<table>
+<tr>
+<td><img src="docs/images/naples-switching.jpg" width="150" alt="BlackBerry Q10: Boot Chooser under BB10"></td>
+<td><img src="docs/images/naples-boot.jpg" width="150" alt="BlackBerry Q10: Start picture"></td>
+<td><img src="docs/images/naples-home.jpg" width="150" alt="BlackBerry Q10: Home screen"></td>
+<td><img src="docs/images/naples-quick-settings.jpg" width="150" alt="BlackBerry Q10: Quick settings"></td>
+<td><img src="docs/images/naples-camera.jpg" width="150" alt="BlackBerry Q10: Camera"></td>
+</tr>
+<tr>
+<td align="center">Boot Chooser under BB10<br>BB10에서 전환</td>
+<td align="center">Start picture<br>시작 화면</td>
+<td align="center">Home screen<br>홈 화면</td>
+<td align="center">Quick settings<br>빠른 설정</td>
+<td align="center">Camera<br>카메라</td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/images/naples-start.gif" width="250" alt="From BB10 to the Android home screen"><br>From BB10 to Android, 10 times faster than real. The wait before it is not shown.<br>BB10에서 안드로이드로, 10배 빠르게. 그 전의 대기 시간은 빠져 있습니다.</p>
 
 ## 한국어
 
