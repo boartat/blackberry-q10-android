@@ -42,7 +42,7 @@ rely on it for emergency calls.
 </tr>
 </table>
 
-<p align="center"><img src="docs/images/naples-start.gif" width="250" alt="From BB10 to the Android home screen"><br>From BB10 to Android, 10 times faster than real. The wait before it is not shown.<br>BB10에서 안드로이드로, 10배 빠르게. 그 전의 대기 시간은 빠져 있습니다.</p>
+<p align="center"><img src="docs/images/naples-start.gif" width="250" alt="From BB10 to the Android home screen"><br>BB10 → Android (실제 약 1분 47초, 대기 시간 제외)<br>About 1 min 47 s in real time, waiting not included</p>
 
 ## 한국어
 
