@@ -5,6 +5,9 @@
 Naples runs Android 12L (LineageOS 19.1, unofficial) on the original hardware of the BlackBerry Q10. BlackBerry 10 stays
 installed, and a restart brings it back.
 
+**As far as I know, this is the first public release, with source code and install files, of Android running on the original
+hardware of the Q10** (as of 29 December 2026).
+
 **This page is only a signpost.** The source code, downloads, guides and issues are in
 **[boartat/bb2droid](https://github.com/boartat/bb2droid)**.
 
@@ -49,6 +52,8 @@ rely on it for emergency calls.
 블랙베리 Q10을 개조없이 안드로이드 12L을 설치하는 비공식 포팅입니다. BB10은 지워지지않으며, 다시 시작하면 BB10으로
 돌아갑니다. **이곳은 안내 페이지입니다.** 소스와 설치파일, 문의는 [boartat/bb2droid](https://github.com/boartat/bb2droid)에
 있습니다. 감사합니다.
+
+**제가 아는 한, Q10의 원래 하드웨어에서 안드로이드를 켜고 소스와 설치 파일까지 공개한 첫 사례입니다.** (2026년 12월 29일 기준)
 
 - [내려받기](https://github.com/boartat/bb2droid/releases/tag/v0.2.0-naples)
 - [설치 설명서](https://github.com/boartat/bb2droid/blob/naples-q10/docs/naples-install.ko.md)
