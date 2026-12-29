@@ -11,7 +11,7 @@ hardware of the Q10** (as of 29 December 2026).
 **This page is only a signpost.** The source code, downloads, guides and issues are in
 **[boartat/bb2droid](https://github.com/boartat/bb2droid)**.
 
-- [Download Naples 0.2.0](https://github.com/boartat/bb2droid/releases/tag/v0.2.0-naples)
+- [Download Naples 0.2.1](https://github.com/boartat/bb2droid/releases/tag/v0.2.1-naples)
 - [Installation guide](https://github.com/boartat/bb2droid/blob/naples-q10/docs/naples-install.md)
 - [Current status and risks](https://github.com/boartat/bb2droid#status)
 - [Questions and problems](https://github.com/boartat/bb2droid/issues)
@@ -48,6 +48,18 @@ rely on it for emergency calls.
 
 <p align="center"><img src="docs/images/naples-start.gif" width="250" alt="From BB10 to the Android home screen"><br>BB10 → Android (실제 약 1분 47초, 대기 시간 제외)<br>About 1 min 47 s in real time, waiting not included</p>
 
+## New in 0.2.1
+
+<table>
+<tr>
+<td align="center"><img src="docs/images/naples-021-recent-apps.gif" width="230" alt="Naples 0.2.1: Recent apps"><br>Recent apps<br>최근 앱 넘기기</td>
+<td align="center"><img src="docs/images/naples-021-quick-settings.gif" width="230" alt="Naples 0.2.1: Quick settings"><br>Quick settings<br>빠른 설정 접기</td>
+<td align="center"><img src="docs/images/naples-021-power-menu.gif" width="230" alt="Naples 0.2.1: Power menu"><br>Power menu<br>화면에 맞춘 전원 메뉴</td>
+</tr>
+</table>
+
+Recorded on the phone itself. [Everything that is new](https://github.com/boartat/bb2droid/releases/tag/v0.2.1-naples)
+
 ## 한국어
 
 블랙베리 Q10을 개조없이 안드로이드 12L을 설치하는 비공식 포팅입니다. BB10은 지워지지않으며, 다시 시작하면 BB10으로
@@ -56,7 +68,7 @@ rely on it for emergency calls.
 
 **제가 아는 한, Q10의 원래 하드웨어에서 안드로이드를 켜고 소스와 설치 파일까지 공개한 첫 사례입니다.** (2026년 12월 29일 기준)
 
-- [내려받기](https://github.com/boartat/bb2droid/releases/tag/v0.2.0-naples)
+- [내려받기](https://github.com/boartat/bb2droid/releases/tag/v0.2.1-naples)
 - [설치 설명서](https://github.com/boartat/bb2droid/blob/naples-q10/docs/naples-install.ko.md)
 - [루팅 설명서](https://github.com/boartat/bb2droid/blob/naples-q10/docs/naples-root.ko.md) (루팅하면 폰의 내용이 모두 지워집니다)
 
